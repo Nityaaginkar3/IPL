@@ -32,7 +32,7 @@ public class TeamRepository {
 	public static Team getRCBTeamDetails() {
 		   Team team = new Team();
 			team.setId(103);
-			team.setTeamName("Royal Challengers Banglore");
+			team.setTeamName("Royal Challenger Banglore");
 			team.setCaptainName("Virat Kohli");
 			team.setCoachName("Andy Flower");
 			team.setQualified(true);
